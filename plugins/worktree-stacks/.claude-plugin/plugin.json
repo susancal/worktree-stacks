@@ -1,0 +1,5 @@
+{
+  "name": "worktree-stacks",
+  "description": "Run every git worktree as its own docker compose stack: per-worktree port slots, auto-start on create, teardown on remove.",
+  "version": "0.1.0"
+}
